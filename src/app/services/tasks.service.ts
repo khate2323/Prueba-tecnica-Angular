@@ -10,7 +10,7 @@ private readonly apiBase = 'https://jsonplaceholder.typicode.com';
 
   constructor(private readonly http: HttpClient) {}
 
-  getTasksbyProjectId(idProject:string): Observable<any[]> {
+  getTasksByProjectId(idProject:string): Observable<any[]> {
     return this.http.get<any[]>(this.apiBase + '/todos?userId='+idProject);
   }
 }

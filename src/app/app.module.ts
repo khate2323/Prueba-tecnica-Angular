@@ -10,9 +10,10 @@ import { MatDialogModule } from '@angular/material/dialog';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
+import { ConfirmDeleteComponent } from './shared/components/confirm-delete/confirm-delete.component';
 
 @NgModule({
-  declarations: [AppComponent],
+  declarations: [AppComponent, ConfirmDeleteComponent],
   imports: [
     BrowserModule,
     AppRoutingModule,

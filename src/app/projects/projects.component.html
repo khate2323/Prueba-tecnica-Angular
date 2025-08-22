@@ -1,6 +1,30 @@
-<div>
-  <button (click)="openDialog()">Crear proyecto</button>
-  <div class="flex justify-center" *ngFor="let project of listProjects">
-    <app-card-project [project]="project"> </app-card-project>
+<div class="projects-container">
+  <!-- Botón crear proyecto -->
+  <div class="create-btn">
+    <button (click)="openDialog()">+ Crear proyecto</button>
+  </div>
+
+  <!-- Lista de proyectos -->
+  <div class="projects-grid">
+    <div *ngFor="let project of listProjects" class="project-card">
+      <!-- Header -->
+      <div class="project-card__header">
+        <h2>{{ project?.name || "Proyecto sin nombre" }}</h2>
+        <p>@{{ project?.username || "usuario" }} · ID: {{ project?.id || "N/A" }}</p>
+      </div>
+
+      <!-- Acciones -->
+      <div class="project-card__actions">
+        <button (click)="viewDetailsProduct(project?.id)" class="btn btn-info">
+          Ver tareas
+        </button>
+        <button (click)="editProduct(project)" class="btn btn-warning">
+          Editar
+        </button>
+        <button (click)="deleteProduct(project.id)" class="btn btn-danger">
+          Eliminar
+        </button>
+      </div>
+    </div>
   </div>
 </div>

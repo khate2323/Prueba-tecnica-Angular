@@ -1,0 +1,131 @@
+/* Contenedor general */
+.tasks-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Botón crear tarea */
+.create-btn {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.create-btn button {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.create-btn button:hover {
+  background: #1e40af;
+}
+
+/* Grid de tareas */
+.tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjetas */
+.task-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.task-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  background: #3b82f6;
+  color: #fff;
+}
+
+.task-card__header h2 {
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Estado */
+.status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border-radius: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status.done {
+  background: #16a34a;
+}
+
+.status.pending {
+  background: #dc2626;
+}
+
+/* Body */
+.task-card__body {
+  padding: 1rem;
+}
+
+.task-card__body .title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  color: #374151;
+}
+
+.task-card__body .user {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Actions */
+.task-card__actions {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.8rem 1rem 1rem;
+}
+
+.btn {
+  flex: 1;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-warning {
+  background: #facc15;
+  color: #000;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: #fff;
+}

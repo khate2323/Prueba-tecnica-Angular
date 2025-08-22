@@ -1,6 +1,37 @@
+<div class="tasks-container">
+  <!-- Botón Crear -->
+  <div class="create-btn">
+    <button (click)="createTask()">+ Crear Tarea</button>
+  </div>
 
-<div>
-  <div *ngFor="let task of  listTasks">
-<app-card-task [task] = "task"></app-card-task>
+  <!-- Lista de tareas -->
+  <div class="tasks-grid">
+    <div *ngFor="let task of listTasks" class="task-card" [class.completed]="task.completed">
+      <!-- Header -->
+      <div class="task-card__header">
+        <h2>Tarea #{{ task.id }}</h2>
+        <span class="status" [class.done]="task.completed" [class.pending]="!task.completed">
+          {{ task.completed ? "Completada" : "Pendiente" }}
+        </span>
+      </div>
+
+      <!-- Body -->
+      <div class="task-card__body">
+        <p class="title">{{ task.title }}</p>
+        <p class="user">
+          Proyecto <strong>#{{ task.userId }}</strong>
+        </p>
+      </div>
+
+      <!-- Actions -->
+      <div class="task-card__actions">
+        <button class="btn btn-warning" (click)="editTask(task)">
+          ✏️ Editar
+        </button>
+        <button class="btn btn-danger" (click)="deleteProduct(task.id)">
+          🗑️ Eliminar
+        </button>
+      </div>
+    </div>
   </div>
 </div>

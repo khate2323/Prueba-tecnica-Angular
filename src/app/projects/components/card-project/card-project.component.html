@@ -1,7 +1,14 @@
-<div (click)="viewDetailsProduct(project?.id)" class="project-card">
+<div class="project-card">
   <!-- Header -->
   <div class="project-card__header">
     <h2>{{ project?.name || "" }}</h2>
     <p>@{{ project?.username || "" }} - ID: {{ project?.id || "" }}</p>
+  </div>
+  <div class="flex gap-4">
+    <button (click)="viewDetailsProduct(project?.id)" class="bg-info">
+      Ver tareas
+    </button>
+    <button (click)="editProduct(project)" class="bg-warning">Editar</button>
+    <button class="bg-danger">Eliminar</button>
   </div>
 </div>

@@ -13,4 +13,8 @@ export class ProjectsService {
   getProjects(): Observable<any[]> {
     return this.http.get<any[]>(this.apiBase + '/users');
   }
+
+  getProject(id: number): Observable<any> {
+    return this.http.get<any>(this.apiBase + '/users/' + id);
+  }
 }

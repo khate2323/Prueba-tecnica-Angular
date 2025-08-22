@@ -1,0 +1,20 @@
+<h2 mat-dialog-title class="dialog-title">Confirmar acción</h2>
+
+<mat-dialog-content class="dialog-content">
+  <p>
+    Esta acción no se puede deshacer. ¿Estás seguro de que deseas eliminar este
+    registro?
+  </p>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end" class="dialog-actions">
+  <button mat-button mat-dialog-close class="btn-cancel">Cancelar</button>
+  <button
+    mat-raised-button
+    color="warn"
+    [mat-dialog-close]="true"
+    class="btn-delete"
+  >
+    Eliminar
+  </button>
+</mat-dialog-actions>
