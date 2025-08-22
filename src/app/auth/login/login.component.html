@@ -1,0 +1,22 @@
+
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <!-- Email -->
+  <label>Email:</label>
+  <input type="email" formControlName="email" />
+  <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+    <small *ngIf="loginForm.get('email')?.hasError('required')">El email es obligatorio</small>
+    <small *ngIf="loginForm.get('email')?.hasError('email')">Formato inválido</small>
+  </div>
+
+  <!-- Password -->
+  <label>Contraseña:</label>
+  <input type="password" formControlName="password" />
+  <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+    <small *ngIf="loginForm.get('password')?.hasError('required')">La contraseña es obligatoria</small>
+    <small *ngIf="loginForm.get('password')?.hasError('minlength')">
+      Debe tener al menos 6 caracteres
+    </small>
+  </div>
+
+  <button type="submit">Iniciar sesión</button>
+</form>

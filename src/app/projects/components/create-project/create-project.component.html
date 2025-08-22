@@ -1,0 +1,24 @@
+<h2 mat-dialog-title>Crear Proyecto</h2>
+<mat-dialog-content>
+  <form [formGroup]="myForm" (ngSubmit)="onSubmit()">
+    <p>Completa la información del proyecto:</p>
+    <mat-form-field class="with-full">
+      <mat-label>ID</mat-label>
+      <input formControlName="id" matInput />
+    </mat-form-field>
+    <mat-form-field class="with-full">
+      <mat-label>Titulo</mat-label>
+      <input formControlName="title" matInput />
+    </mat-form-field>
+    <mat-form-field class="with-full">
+      <mat-label>Descripción</mat-label>
+      <input formControlName="description" matInput />
+    </mat-form-field>
+    <br />
+    <button mat-button color="primary" type="submit">Guardar</button>
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Cancelar</button>
+</mat-dialog-actions>

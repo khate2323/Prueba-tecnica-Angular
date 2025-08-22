@@ -1,0 +1,13 @@
+<div class="task-card" [class.completed]="task.completed">
+  <div class="task-card__header">
+    <h2>Tarea #{{ task.id }}</h2>
+    <span class="status">
+      {{ task.completed ? "Completada ✅" : "Pendiente ⏳" }}
+    </span>
+  </div>
+
+  <div class="task-card__body">
+    <p class="title">{{ task.title }}</p>
+    <p class="user">Asignada al usuario: <strong>{{ task.userId }}</strong></p>
+  </div>
+</div>

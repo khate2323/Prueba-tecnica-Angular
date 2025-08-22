@@ -1,0 +1,7 @@
+<div (click)="viewDetailsProduct(project?.id)" class="project-card">
+  <!-- Header -->
+  <div class="project-card__header">
+    <h2>{{ project?.name || "" }}</h2>
+    <p>@{{ project?.username || "" }} - ID: {{ project?.id || "" }}</p>
+  </div>
+</div>

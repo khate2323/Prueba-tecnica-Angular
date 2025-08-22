@@ -1,0 +1,6 @@
+<div>
+  <button (click)="openDialog()">Crear proyecto</button>
+  <div class="flex justify-center" *ngFor="let project of listProjects">
+    <app-card-project [project]="project"> </app-card-project>
+  </div>
+</div>
