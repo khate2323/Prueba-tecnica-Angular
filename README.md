@@ -1,27 +1,62 @@
-# Prueba
+# 📌 Prueba Técnica Frontend - Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+Este proyecto corresponde a la **prueba técnica para desarrollador frontend en Angular (IN-FR-21 V2)**.  
+El objetivo es construir una aplicación web que gestione **Proyectos y Tareas**, evaluando habilidades en Angular tales como consumo de APIs, manejo de formularios reactivos, Lazy Loading, modularidad y servicios.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🚀 Objetivo del Proyecto
 
-## Code scaffolding
+Desarrollar una aplicación con las siguientes funcionalidades:
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+1. **Autenticación (Login/Logout)**  
+   - Simulación de login con almacenamiento de sesión en `LocalStorage`.  
+   - Redirección a la vista principal tras autenticación.  
+   - Botón de logout disponible tras iniciar sesión.  
 
-## Build
+2. **Lista de Proyectos**  
+   - Visualización de proyectos consumidos desde la API pública:  
+     👉 `https://jsonplaceholder.typicode.com/users`  
+   - Cada proyecto incluye **ID, título y descripción**.  
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+3. **Vista de Tareas**  
+   - Al seleccionar un proyecto, se muestran las tareas asociadas desde:  
+     👉 `https://jsonplaceholder.typicode.com/todos`  
+   - Cada tarea muestra **ID, título y estado (completada o no)**.  
+   - Implementación de **Lazy Loading** para el módulo de tareas.  
 
-## Running unit tests
+4. **Gestión de Proyectos/Tareas (Crear y Editar)**  
+   - Formularios **reactivos** con validaciones:  
+     - Títulos obligatorios.  
+     - Estado de tarea con checkbox.  
+   - Formularios modulares y reutilizables.  
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+5. **Eliminar Proyectos/Tareas con Modales**  
+   - Confirmación de eliminación mediante **modales** (Angular Material o PrimeNG).  
 
-## Running end-to-end tests
+6. **Manejo de Errores HTTP**  
+   - Servicio genérico para peticiones HTTP.  
+   - Mensajes claros en la UI al ocurrir errores.  
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+7. **Protección de Rutas (Guards)**  
+   - Solo usuarios autenticados pueden acceder a proyectos y tareas.  
+   - Redirección al login para usuarios no autenticados.  
 
-## Further help
+---
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## 🛠️ Requisitos Técnicos
+
+- **Angular 16+**
+- Lazy Loading en módulos de proyectos y tareas.  
+- Formularios 100% reactivos con validaciones personalizadas.  
+- Servicios para consumo de APIs y manejo de errores.  
+- Modularidad:  
+  - Módulo de autenticación.  
+  - Módulo de proyectos.  
+  - Módulo de tareas.  
+- Interfaz de usuario clara, amigable y con feedback al usuario.  
+
+---
+
+## 📂 Estructura Propuesta
+
